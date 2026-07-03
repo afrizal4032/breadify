@@ -1,0 +1,260 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f6f0e8;
+  color: #333;
+  line-height: 1.6;
+}
+
+.container {
+  width: min(1120px, 100% - 2rem);
+  margin: 0 auto;
+}
+
+header {
+  background: #c17b4f;
+  color: #fff;
+  padding: 1.5rem 0;
+}
+
+header .brand {
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  padding: .35rem .75rem;
+  border-radius: 999px;
+  transition: background .2s ease;
+}
+
+nav a:hover {
+  background: rgba(255,255,255,.2);
+}
+
+.hero {
+  padding: 3rem 0;
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.hero-info h1 {
+  font-size: clamp(2.4rem, 4vw, 3.6rem);
+  margin-bottom: 1rem;
+}
+
+.hero-info p {
+  max-width: 40rem;
+  color: #4f3c2f;
+  margin-bottom: 1.5rem;
+}
+
+.btn-primary {
+  display: inline-block;
+  background: #d88c53;
+  color: #fff;
+  text-decoration: none;
+  padding: .95rem 1.5rem;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 25px rgba(0,0,0,.12);
+}
+
+.hero-image {
+  min-height: 360px;
+  background: url('https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=900&q=80') center/cover no-repeat;
+  border-radius: 1.5rem;
+  box-shadow: 0 20px 40px rgba(0,0,0,.08);
+}
+
+.products {
+  margin: 3rem 0;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.section-title h2 {
+  font-size: 1.75rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background: #fff;
+  border-radius: 1.2rem;
+  padding: 1.25rem;
+  box-shadow: 0 18px 40px rgba(0,0,0,.05);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 1rem;
+  margin-bottom: 1rem;
+  object-fit: cover;
+  height: 180px;
+}
+
+.card h3 {
+  font-size: 1.2rem;
+  margin-bottom: .5rem;
+}
+
+.card p {
+  color: #6b5e51;
+  margin-bottom: 1rem;
+}
+
+.card .price {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #c17b4f;
+}
+
+.card button {
+  margin-top: 1rem;
+  width: 100%;
+  border: none;
+  background: #c17b4f;
+  color: #fff;
+  padding: .9rem;
+  border-radius: .9rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.card button:hover {
+  background: #a6633b;
+}
+
+.cart-panel {
+  background: #fff;
+  border-radius: 1.5rem;
+  padding: 1.25rem;
+  box-shadow: 0 18px 40px rgba(0,0,0,.05);
+}
+
+.cart-panel h2 {
+  margin-bottom: 1rem;
+}
+
+.cart-list {
+  list-style: none;
+  margin-bottom: 1rem;
+}
+
+.cart-item {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: .75rem;
+  align-items: center;
+  padding: .75rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.cart-item:last-child {
+  border-bottom: none;
+}
+
+.cart-item span {
+  display: block;
+}
+
+.cart-item .item-name {
+  font-weight: 600;
+}
+
+.cart-item .item-meta {
+  color: #6b5e51;
+  font-size: .9rem;
+}
+
+.cart-item button {
+  background: transparent;
+  border: none;
+  color: #c17b4f;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.cart-summary {
+  padding: 1rem;
+  background: #f8f2ec;
+  border-radius: 1rem;
+}
+
+.cart-summary p {
+  margin-bottom: .5rem;
+}
+
+.checkout {
+  display: inline-block;
+  width: 100%;
+  text-align: center;
+  background: #c17b4f;
+  color: #fff;
+  padding: .95rem;
+  border-radius: 50px;
+  text-decoration: none;
+  margin-top: 1rem;
+}
+
+footer {
+  padding: 2rem 0 1rem;
+  text-align: center;
+  color: #666;
+}
+
+@media (max-width: 860px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-image {
+    min-height: 260px;
+  }
+}
+
+@media (max-width: 620px) {
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .section-title {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: .75rem;
+  }
+}

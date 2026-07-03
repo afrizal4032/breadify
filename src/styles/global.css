@@ -1,0 +1,8 @@
+/* File contoh: global styles */
+:root {
+  --brand-color: #c46a31;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
