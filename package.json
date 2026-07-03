@@ -5,12 +5,11 @@
   "type": "module",
   "homepage": "https://afrizal4032.github.io/breadify",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "lint": "eslint .",
-    "preview": "vite preview",
-    "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist"
+  "dev": "vite",
+  "build": "vite build",
+  "lint": "eslint .",
+  "preview": "vite preview"
+
   },
   "dependencies": {
     "bootstrap": "^5.3.8",
